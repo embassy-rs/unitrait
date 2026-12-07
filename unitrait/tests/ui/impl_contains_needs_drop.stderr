@@ -25,5 +25,3 @@ note: erroneous constant encountered
 ...
 35 |   foo_impl!(MyImpl);
    |   ----------------- in this macro invocation
-   |
-   = note: this note originates in the macro `foo_impl` (in Nightly builds, run with -Z macro-backtrace for more info)
